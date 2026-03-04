@@ -1,0 +1,11 @@
+--no-global
+-J-Dsbt.boot.directory=/home/user/.local/share/sbt/boot
+-J-Dsbt.global.localcache=/home/user/.cache/sbt
+-J-Dsbt.ivy.home=/home/user/.cache/ivy2
+
+-J-Dsbt.banner=false
+#-J-Dsbt.supershell=false
+#-J-Dsbt.task.timings=true
+
+-J-Xmx5000m
+

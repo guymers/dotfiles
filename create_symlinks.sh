@@ -12,17 +12,11 @@ files=(
 .bash_aliases
 .bashrc
 startx.sh
-.vimrc
-.Xdefaults
 .xinitrc
-.Xmodmap
-.Xresources
 )
 for f in "${files[@]}"; do
 	ln -s ".config/.dotfiles/$f"
 done
-
-ln -s ".config/.dotfiles/config/gtk-2.0/gtkrc" ".gtkrc-2.0"
 
 cd "$HOME/.config"
 
@@ -31,14 +25,16 @@ chromium-flags.conf
 fontconfig
 foot
 git
+gtk-2.0
 gtk-3.0
 ideavim
 labwc
+maven
 openbox
 paru
 postgresql
 readline
-redshift
+X11
 )
 for f in "${config_files[@]}"; do
 	ln -s ".dotfiles/config/$f"
