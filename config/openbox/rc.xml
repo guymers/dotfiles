@@ -68,16 +68,12 @@
   </desktops>
   <resize>
     <drawContents>yes</drawContents>
-    <popupShow>Nonpixel</popupShow>
-    <!-- 'Always', 'Never', or 'Nonpixel' (xterms and such) -->
-    <popupPosition>Center</popupPosition>
-    <!-- 'Center', 'Top', or 'Fixed' -->
+    <popupShow>Nonpixel</popupShow> <!-- 'Always', 'Never', or 'Nonpixel' (xterms and such) -->
+    <popupPosition>Center</popupPosition> <!-- 'Center', 'Top', or 'Fixed' -->
     <popupFixedPosition>
       <!-- these are used if popupPosition is set to 'Fixed' -->
-      <x>10</x>
-      <!-- positive number for distance from left edge, negative number for distance from right edge, or 'Center' -->
-      <y>10</y>
-      <!-- positive number for distance from top edge, negative number for distance from bottom edge, or 'Center' -->
+      <x>10</x> <!-- positive number for distance from left edge, negative number for distance from right edge, or 'Center' -->
+      <y>10</y> <!-- positive number for distance from top edge, negative number for distance from bottom edge, or 'Center' -->
     </popupFixedPosition>
   </resize>
   <!-- You can reserve a portion of your screen where windows will not cover when
@@ -130,24 +126,16 @@
       </action>
     </keybind>
     <keybind key="W-1">
-      <action name="GoToDesktop">
-        <to>1</to>
-      </action>
+      <action name="GoToDesktop"><to>1</to></action>
     </keybind>
     <keybind key="W-2">
-      <action name="GoToDesktop">
-        <to>2</to>
-      </action>
+      <action name="GoToDesktop"><to>2</to></action>
     </keybind>
     <keybind key="W-3">
-      <action name="GoToDesktop">
-        <to>3</to>
-      </action>
+      <action name="GoToDesktop"><to>3</to></action>
     </keybind>
     <keybind key="W-4">
-      <action name="GoToDesktop">
-        <to>4</to>
-      </action>
+      <action name="GoToDesktop"><to>4</to></action>
     </keybind>
     <keybind key="W-d">
       <action name="ToggleShowDesktop"/>
@@ -249,14 +237,10 @@
         <action name="Resize"/>
       </mousebind>
       <mousebind button="A-Up" action="Click">
-        <action name="GoToDesktop">
-          <to>previous</to>
-        </action>
+        <action name="GoToDesktop"><to>previous</to></action>
       </mousebind>
       <mousebind button="A-Down" action="Click">
-        <action name="GoToDesktop">
-          <to>next</to>
-        </action>
+        <action name="GoToDesktop"><to>next</to></action>
       </mousebind>
     </context>
     <context name="Titlebar">

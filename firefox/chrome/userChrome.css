@@ -1,0 +1,29 @@
+:root {
+  /* Core UI & Tabs */
+  --tab-border-radius: 0px !important;
+  --toolbarbutton-border-radius: 0px !important;
+  --border-radius-xsmall: 0px !important;
+  --border-radius-small: 0px !important;
+  --border-radius-medium: 0px !important;
+  --border-radius-large: 0px !important;
+  --border-radius-xlarge: 0px !important;
+  --border-radius-circle: 0px !important;
+
+  /* Dropdown Panels, Customize Menu & Hover Highlights */
+  --panel-border-radius: 0px !important;
+  --panel-menuitem-border-radius: 0px !important;
+}
+
+/* Right-click Context Menus & Customize Toolbar Container */
+menupopup,
+.menupopup-arrowscrollbox,
+#customization-container {
+  border-radius: 0px !important;
+}
+
+/* Native Context Menu Hover Highlights */
+menupopup > menu,
+menupopup > menuitem,
+menucaption {
+  border-radius: 0px !important;
+}

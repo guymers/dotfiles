@@ -1,8 +1,8 @@
-/.bsp/
-/.idea/
-/.vscode/
+.bsp/
+.idea/
+.vscode/
 
 .bloop/
-/.metals/
-/project/**/metals.sbt
-/project/.sbtboot/
+.metals/
+project/**/metals.sbt
+**/project/.sbtboot/

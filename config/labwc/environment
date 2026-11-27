@@ -1,0 +1,5 @@
+DISPLAY=:0
+WLR_BACKENDS=drm,libinput
+
+WLR_RENDERER=vulkan
+WLR_DRM_DEVICES=/dev/dri/card2

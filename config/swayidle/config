@@ -1,0 +1,4 @@
+timeout 600 'swaylock -f'
+timeout 610 'wlopm --off \*' resume 'wlopm --on \*'
+before-sleep 'swaylock -f'
+lock 'pgrep -x swaylock || swaylock -f'

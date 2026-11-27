@@ -10,5 +10,7 @@
   defaultBranch = master
 [rebase]
   updateRefs = true
+[alias]
+  prune-remote = remote prune origin
 [include]
   path = ~/.config/local_gitconfig

@@ -103,7 +103,7 @@
   <menu id="root-menu" label="Openbox 3">
     <item label="Term">
       <action name="Execute">
-        <command>urxvt</command>
+        <command>alacritty</command>
       </action>
     </item>
     <item label="Computer">

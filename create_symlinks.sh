@@ -22,6 +22,7 @@ cd "$HOME/.config"
 
 config_files=(
 chromium-flags.conf
+environment.d
 fontconfig
 foot
 git
@@ -33,7 +34,9 @@ maven
 openbox
 paru
 postgresql
+python
 readline
+sbt
 X11
 )
 for f in "${config_files[@]}"; do
@@ -42,5 +45,3 @@ done
 
 mkdir "systemd"
 ln -s ".dotfiles/config/systemd/user" "systemd"
-
-systemctl --user enable thunar

@@ -4,134 +4,69 @@
 
   <menu id="apps-editors-menu" label="Editors">
     <item label="IntelliJ">
-      <action name="Execute">
-        <command>intellij-idea-ultimate-edition</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="intellij-idea-ultimate-edition" />
     </item>
   </menu>
 
   <menu id="apps-net-menu" label="Internet">
     <item label="Firefox">
-      <action name="Execute">
-        <command>firefox</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-          <wmclass>Firefox</wmclass>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="firefox" />
     </item>
     <item label="Chromium">
-      <action name="Execute">
-        <command>chromium</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="chromium" />
     </item>
   </menu>
 
   <menu id="apps-office-menu" label="Office">
     <item label="Calc">
-      <action name="Execute">
-        <command>libreoffice --calc</command>
-      </action>
+      <action name="Execute" command="libreoffice --calc" />
     </item>
     <item label="Math">
-      <action name="Execute">
-        <command>libreoffice --math</command>
-      </action>
+      <action name="Execute" command="libreoffice --math" />
     </item>
     <item label="Writer">
-      <action name="Execute">
-        <command>libreoffice --writer</command>
-      </action>
+      <action name="Execute" command="libreoffice --writer" />
     </item>
   </menu>
 
   <menu id="apps-multimedia-menu" label="Multimedia">
     <item label="Music">
-      <action name="Execute">
-        <command>quodlibet</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="quodlibet" />
     </item>
     <item label="Steam">
-      <action name="Execute">
-        <command>com.valvesoftware.Steam</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
-    </item>
-    <item label="Bottles">
-      <action name="Execute">
-        <command>com.usebottles.bottles</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="com.valvesoftware.Steam" />
     </item>
   </menu>
 
   <menu id="system-menu" label="System">
-    <item label="Openbox Configuration Manager">
-      <action name="Execute">
-        <command>obconf</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
-    </item>
     <item label="GTK Theme Manager">
-      <action name="Execute">
-        <command>lxappearance</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="lxappearance" />
     </item>
     <item label="PulseAudio">
-      <action name="Execute">
-        <command>pavucontrol</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="pavucontrol" />
     </item>
-    <item label="Reconfigure Openbox">
-      <action name="Reconfigure"/>
+    <item label="Reconfigure">
+      <action name="Reconfigure" />
     </item>
   </menu>
 
-  <menu id="root-menu" label="Openbox 3">
+  <menu id="root-menu" label="labwc">
     <item label="Term">
-      <action name="Execute">
-        <command>foot</command>
-      </action>
+      <action name="Execute" command="footclient" />
     </item>
     <item label="Computer">
-      <action name="Execute">
-        <command>thunar</command>
-        <startupnotify>
-          <enabled>yes</enabled>
-        </startupnotify>
-      </action>
+      <action name="Execute" command="thunar" />
     </item>
 
-    <menu id="apps-editors-menu"/>
-    <menu id="apps-net-menu"/>
-    <menu id="apps-office-menu"/>
-    <menu id="apps-multimedia-menu"/>
-    <menu id="system-menu"/>
+    <menu id="apps-editors-menu" />
+    <menu id="apps-net-menu" />
+    <menu id="apps-office-menu" />
+    <menu id="apps-multimedia-menu" />
+    <menu id="system-menu" />
     <separator />
-    <item label="Log Out">
-      <action name="Exit">
-        <prompt>yes</prompt>
+    <item label="Exit">
+      <action name="Execute">
+        <command>labnag -m "Session Control:" -f "Ubuntu Mono 13" -y overlay --background-color 293134 --text-color E0E2E4 --border-bottom-color 678CB1 --border-bottom-size 2 --button-background-color 3A4549 --button-border-color 678CB1 --button-border-size 1 --button-text-color E0E2E4 -Z "Logout" "labwc -e" -Z "Reboot" "systemctl reboot" -Z "Shutdown" "systemctl poweroff" -Z "Cancel"</command>
       </action>
     </item>
   </menu>
